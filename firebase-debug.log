@@ -1,0 +1,120 @@
+[debug] [2026-06-19T23:21:03.830Z] ----------------------------------------------------------------------
+[debug] [2026-06-19T23:21:03.851Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules
+[debug] [2026-06-19T23:21:03.853Z] CLI Version:   15.19.0
+[debug] [2026-06-19T23:21:03.853Z] Platform:      win32
+[debug] [2026-06-19T23:21:03.853Z] Node Version:  v26.1.0
+[debug] [2026-06-19T23:21:03.853Z] Time:          Fri Jun 19 2026 23:21:03 GMT+0000 (Greenwich Mean Time)
+[debug] [2026-06-19T23:21:03.854Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-19T23:21:03.867Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[error] 
+[error] Error: No currently active project.
+To run this command, you need to specify a project. You have two options:
+- Run this command with --project <alias_or_project_id>.
+- Set an active project by running firebase use --add, then rerun this command.
+To list all the Firebase projects to which you have access, run firebase projects:list.
+To learn about active projects for the CLI, visit https://firebase.google.com/docs/cli#project_aliases
+
+
+[debug] [2026-06-19T23:21:39.951Z] ----------------------------------------------------------------------
+[debug] [2026-06-19T23:21:39.958Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project my-name-a63cb
+[debug] [2026-06-19T23:21:39.959Z] CLI Version:   15.19.0
+[debug] [2026-06-19T23:21:39.959Z] Platform:      win32
+[debug] [2026-06-19T23:21:39.959Z] Node Version:  v26.1.0
+[debug] [2026-06-19T23:21:39.960Z] Time:          Fri Jun 19 2026 23:21:39 GMT+0000 (Greenwich Mean Time)
+[debug] [2026-06-19T23:21:39.960Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-19T23:21:39.966Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-06-19T23:21:45.431Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-06-19T23:21:45.938Z] Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async GoogleAuth._GoogleAuth_determineClient (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GoogleAuth.getAccessToken (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:722:24)
+    at async autoAuth (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requireAuth.js:28:19)
+    at async requireAuth (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requireAuth.js:90:20)
+    at async requirePermissions (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requirePermissions.js:17:5)
+    at async C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:271:17
+[error] 
+[error] Error: Failed to authenticate, have you run firebase login?
+[debug] [2026-06-19T23:50:16.394Z] ----------------------------------------------------------------------
+[debug] [2026-06-19T23:50:16.412Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project my-name-a63cb
+[debug] [2026-06-19T23:50:16.414Z] CLI Version:   15.19.0
+[debug] [2026-06-19T23:50:16.414Z] Platform:      win32
+[debug] [2026-06-19T23:50:16.414Z] Node Version:  v26.1.0
+[debug] [2026-06-19T23:50:16.414Z] Time:          Fri Jun 19 2026 23:50:16 GMT+0000 (Greenwich Mean Time)
+[debug] [2026-06-19T23:50:16.415Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-19T23:50:16.420Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-06-19T23:50:23.045Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-06-19T23:50:23.123Z] Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async GoogleAuth._GoogleAuth_determineClient (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GoogleAuth.getAccessToken (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:722:24)
+    at async autoAuth (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requireAuth.js:28:19)
+    at async requireAuth (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requireAuth.js:90:20)
+    at async requirePermissions (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requirePermissions.js:17:5)
+    at async C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:271:17
+[error] 
+[error] Error: Failed to authenticate, have you run firebase login?
+[debug] [2026-06-20T08:22:59.963Z] ----------------------------------------------------------------------
+[debug] [2026-06-20T08:22:59.982Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules
+[debug] [2026-06-20T08:22:59.983Z] CLI Version:   15.19.0
+[debug] [2026-06-20T08:22:59.984Z] Platform:      win32
+[debug] [2026-06-20T08:22:59.984Z] Node Version:  v26.1.0
+[debug] [2026-06-20T08:22:59.984Z] Time:          Sat Jun 20 2026 08:22:59 GMT+0000 (Greenwich Mean Time)
+[debug] [2026-06-20T08:22:59.984Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-20T08:22:59.989Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[error] 
+[error] Error: No currently active project.
+To run this command, you need to specify a project. You have two options:
+- Run this command with --project <alias_or_project_id>.
+- Set an active project by running firebase use --add, then rerun this command.
+To list all the Firebase projects to which you have access, run firebase projects:list.
+To learn about active projects for the CLI, visit https://firebase.google.com/docs/cli#project_aliases
+
+
+[debug] [2026-06-20T08:23:59.817Z] ----------------------------------------------------------------------
+[debug] [2026-06-20T08:23:59.822Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only firestore:rules --project my-name-a63cb
+[debug] [2026-06-20T08:23:59.823Z] CLI Version:   15.19.0
+[debug] [2026-06-20T08:23:59.823Z] Platform:      win32
+[debug] [2026-06-20T08:23:59.823Z] Node Version:  v26.1.0
+[debug] [2026-06-20T08:23:59.824Z] Time:          Sat Jun 20 2026 08:23:59 GMT+0000 (Greenwich Mean Time)
+[debug] [2026-06-20T08:23:59.824Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-20T08:23:59.829Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-06-20T08:24:03.264Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-06-20T08:24:03.318Z] Error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+    at GoogleAuth.getApplicationDefaultAsync (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:287:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async GoogleAuth._GoogleAuth_determineClient (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:834:32)
+    at async GoogleAuth.getClient (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:698:20)
+    at async GoogleAuth.getAccessToken (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\google-auth-library\build\src\auth\googleauth.js:722:24)
+    at async autoAuth (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requireAuth.js:28:19)
+    at async requireAuth (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requireAuth.js:90:20)
+    at async requirePermissions (C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\requirePermissions.js:17:5)
+    at async C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\command.js:271:17
+[error] 
+[error] Error: Failed to authenticate, have you run firebase login?
+[debug] [2026-06-20T09:02:02.738Z] ----------------------------------------------------------------------
+[debug] [2026-06-20T09:02:02.744Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\joshu\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:exec --only firestore --project demo-school echo ok
+[debug] [2026-06-20T09:02:02.749Z] CLI Version:   15.19.0
+[debug] [2026-06-20T09:02:02.749Z] Platform:      win32
+[debug] [2026-06-20T09:02:02.749Z] Node Version:  v26.1.0
+[debug] [2026-06-20T09:02:02.750Z] Time:          Sat Jun 20 2026 09:02:02 GMT+0000 (Greenwich Mean Time)
+[debug] [2026-06-20T09:02:02.750Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-20T09:02:02.755Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-06-20T09:02:13.632Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] i  emulators: Shutting down emulators. {"metadata":{"emulator":{"name":"hub"},"message":"Shutting down emulators."}}
+[debug] [2026-06-20T09:02:13.642Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[debug] [2026-06-20T09:02:13.645Z] Error: spawn java ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:286:19)
+    at onErrorNT (node:internal/child_process:507:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[error] 
+[error] Error: Could not spawn `java -version`. Please make sure Java is installed and on your system PATH.
